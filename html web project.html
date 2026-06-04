@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Biography</title>
+    <style>
+        /* Base Page Setup */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6; /* Soft light gray background */
+            color: #333333;
+        }
+
+        /* Header / Navbar styling */
+        header {
+            background-color: #1e293b; /* Deep slate blue */
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Hero Container (Splits into 2 side-by-side columns) */
+        .hero-section {
+            background-color: #ffffff;
+            padding: 60px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            flex-wrap: wrap; /* Keeps it looking good on mobile screens */
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+        }
+
+        .hero-image-box {
+            flex: 1;
+            min-width: 250px;
+            max-width: 300px;
+            height: 300px;
+            background-color: #cbd5e1; /* Placeholder grey for image */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px; /* Smooth rounded corners */
+            font-weight: bold;
+        }
+
+        /* Button Styling */
+        .cta-button {
+            display: inline-block;
+            background-color: #2563eb; /* Vibrant blue */
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background 0.2s;
+        }
+        .cta-button:hover {
+            background-color: #1d4ed8; /* Darker blue on hover */
+        }
+
+        /* Interests Section (3 Column Grid Layout) */
+        .interests-section {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .grid-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        /* Card Styling */
+        .card {
+            background: white;
+            padding: 30px;
+            width: 220px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); /* Subtle drop shadow */
+        }
+
+        .card-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e293b;
+            color: #94a3b8;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HEADER SECTION -->
+    <header>
+        <div><strong>MyLogo</strong></div>
+    </header>
+
+    <!-- 2. HERO SECTION (2 Columns) -->
+    <section class="hero-section">
+        <!-- Column 1: Text -->
+        <div class="hero-text">
+            <h1>Hi, my name is Rayan a aspiring tech bro</h1>
+            <p>Welcome to my page! Lets dive right in why am i here where did i come from</p>
+            <a href="#" class="cta-button">Contact Me</a>
+        </div>
+        <!-- Column 2: Image Placeholder -->
+        <div class="hero-image-box">
+            
+        </div>
+    </section>
+
+    <!-- 3. INTERESTS SECTION (3 Columns / Cards) -->
+    <section class="interests-section">
+        <h2>My Core Interests</h2>
+        
+        <div class="grid-container">
+            <!-- Card 1 -->
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h3>Tech and Ai </h3>
+                <p>Building and Selling and building impacful solutions for clients</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <div class="card-icon">📚</div>
+                <h3>Reading</h3>
+                <p>Exploring emerging tech and ai reading self development books and stories on substack and fictional books</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <div class="card-icon">🎮</div>
+                <h3>finance</h3>
+                <p>Enjoying learning about savings new wasy to invest ethically and financial inclusion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FOOTER SECTION -->
+    <footer>
+        <p>&copy; 2026 My about me Page. Built with HTML & CSS.</p>
+    </footer>
+
+</body>
+</html>
